@@ -1,0 +1,15 @@
+Package: python3-lamvnu-bv-runtime
+Version: 1.0.0
+Architecture: all
+Maintainer: Lam Pham <phamlamuet@gmail.com>
+Depends: chromium, fonts-liberation, python3, python3-websocket, python3-xlib, xvfb
+Filename: ./python3-lamvnu-bv-runtime_1.0.0_all.deb
+Size: 6610
+MD5sum: 8452d788ebd86276bf8ee8c489362098
+SHA1: 6a823df5beb88cbb71ca46b84fe97f98c483fed7
+SHA256: 88c3cd22108d207591aff207b8f134ae5cef8fe8c0253f5c1eac780029cac979
+Section: python
+Priority: optional
+Description: Browser verification runtime for the lamvnu Bot Virus submission
+ Versioned runtime package used by the associated challenge submission.
+
